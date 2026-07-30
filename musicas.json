@@ -1,0 +1,112 @@
+[
+    {
+        "nomeJP": "ワールドイズマイン",
+        "nomeEN": "World Is Mine",
+        "produtor": "ryo",
+        "vocaloid": "Hatsune Miku",
+        "imagem": "imagens/0.png",
+        "ano": 2008,
+        "idioma": "Japanese",
+        "video": "https://www.youtube.com/watch?v=JW-bFg06Qgc"
+    },
+
+    {
+        "nomeJP": "ローリンガール",
+        "nomeEN": "Rolling Girl",
+        "produtor": "wowaka",
+        "vocaloid": "Hatsune Miku",
+        "imagem": "imagens/1.png",
+        "ano": 2010,
+        "idioma": "Japanese",
+        "video": "https://www.youtube.com/watch?v=vnw8zURAxkU"
+    },
+
+    {
+        "nomeJP": "少女A",
+        "nomeEN": "Young Girl A",
+        "produtor": "siinamota",
+        "vocaloid": "Kagamine Rin",
+        "imagem": "imagens/2.png",
+        "ano": 2013,
+        "idioma": "Japanese",
+        "video": "https://www.youtube.com/watch?v=AqI97zHMoQw"
+    },
+
+    {
+        "nomeJP": "アゲアゲアゲイン",
+        "nomeEN": "Ageage Again",
+        "produtor": "Mitchie M",
+        "vocaloid": "Hatsune Miku",
+        "imagem": "imagens/3.png",
+        "ano": 2013,
+        "idioma": "Japanese",
+        "video": "https://www.youtube.com/watch?v=uwwU55zBYlQ"
+    },
+
+    {
+        "nomeJP": "ゴーストルール",
+        "nomeEN": "Ghost Rule",
+        "produtor": "DECO*27",
+        "vocaloid": "Hatsune Miku",
+        "imagem": "imagens/4.png",
+        "ano": 2016,
+        "idioma": "Japanese",
+        "video": "https://www.youtube.com/watch?v=KushW6zvazM"
+    },
+
+    {
+        "nomeJP": "オーバーライド",
+        "nomeEN": "Override",
+        "produtor": "吉田夜世",
+        "vocaloid": "Kasane Teto",
+        "imagem": "imagens/5.png",
+        "ano": 2023,
+        "idioma": "Japanese",
+        "video": "https://www.youtube.com/watch?v=LLjfal8jCYI"
+    },
+
+    {
+        "nomeJP": "レモンメロンクッキー",
+        "nomeEN": "LEMON MELON COOKIE",
+        "produtor": "TAK",
+        "vocaloid": "Hatsune Miku",
+        "imagem": "imagens/6.png",
+        "ano": 2025,
+        "idioma": "Japanese",
+        "video": "https://www.youtube.com/watch?v=5l8VZEyNRH8"
+    },
+
+    {
+        "nomeJP": "モニタリング",
+        "nomeEN": "Monitoring",
+        "produtor": "DECO*27",
+        "vocaloid": "Hatsune Miku",
+        "imagem": "imagens/7.png",
+        "ano": 2024,
+        "idioma": "Japanese",
+        "video": "https://www.youtube.com/watch?v=kbNdx0yqbZE"
+    },
+
+    {
+        "nomeJP": "KING",
+        "nomeEN": "",
+        "produtor": "Kanaria",
+        "vocaloid": "V3 Gumi",
+        "imagem": "imagens/8.png",
+        "ano": 2020,
+        "idioma": "Japanese",
+        "video": "https://www.youtube.com/watch?v=cm-l2h6GB8Q"
+    },
+
+    {
+        "nomeJP": "メズマライザー",
+        "nomeEN": "Mesmerizer",
+        "produtor": "サツキ",
+        "vocaloid": "Hatsune Miku, Kasane Teto",
+        "imagem": "imagens/9.png",
+        "ano": 2024,
+        "idioma": "Japanese",
+        "video": "https://www.youtube.com/watch?v=19y8YTbvri8"
+    }
+
+]

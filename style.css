@@ -1,0 +1,113 @@
+.negrito {
+    font-weight: bold;
+}
+
+
+body {
+    background-image: url(../imagens/wallpaper.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    font-family: Arial, sans-serif;
+}
+
+.caixa {
+    border: 4px solid rgba(236, 232, 232, 0.032);
+    padding: 1px;
+    background-color: rgba(91, 90, 90, 0.323);
+}
+
+.caixa_imagem {
+    border: 4px solid rgb(0, 0, 0);
+    width: fit-content;
+}
+
+.caixa_titulo {
+    border: 4px solid rgb(2, 0, 0);
+    padding: 1px;
+    background-color: rgba(255, 254, 254, 0.573);
+    width: fit-content;
+}
+
+.caixa_mini {
+    border: 4px solid rgb(2, 0, 0);
+    padding: 1px;
+    background-color: rgb(255, 254, 254);
+    width: fit-content;
+    transition: opacity 0.3s ease;
+}
+
+.caixa_mini:hover {
+    opacity: 0.5;
+}
+
+.caixa_imagem img {
+    display: block;
+}
+
+.produtor {
+    color: #763b03
+}
+
+.vocaloid {
+    color: #0e5252;
+}
+
+.ano {
+    color: #7c06a7;
+}
+
+.idioma {
+    color: #a70606;
+}
+
+.nomejp {
+    color: #680c6e;
+}
+
+.nomeen {
+    color: #a7247b;
+}
+
+#produtor {
+    color: #763b03
+}
+
+#vocaloid {
+    color: #0e5252;
+}
+
+#ano {
+    color: #7c06a7;
+}
+
+#idioma {
+    color: #a70606;
+}
+
+#nomejp {
+    color: #680c6e;
+}
+
+#nomeen {
+    color: #a7247b;
+}
+
+.nomes {
+    display: inline-block;
+    vertical-align: top;
+}
+
+.catalogo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.catalogo a {
+    text-decoration: none;
+    color: inherit;
+}
+
