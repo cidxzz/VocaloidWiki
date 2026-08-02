@@ -1,15 +1,15 @@
 # VocaWiki
 
-My first website built to practice front-end development. It is a mini Vocaloid wiki containing 10 songs.
+Meu primeiro site criado para praticar desenvolvimento front-end. É uma mini wiki de Vocaloid contendo 10 músicas.
 
-## Technologies Used
+## Tecnologias Utilizadas
 
-* **HTML**: Page structure and layout skeleton.
-* **CSS**: Styling and visual customization.
-* **JavaScript**: Used to automate data handling and dynamic loading.
-* **JSON**: Local data storage for song information.
+* **HTML**: Estrutura da página e esqueleto do layout.
+* **CSS**: Estilização e personalização visual.
+* **JavaScript**: Utilizado para automatizar a manipulação de dados e o carregamento dinâmico.
+* **JSON**: Armazenamento local de dados para as informações das músicas.
 
-## Featured Songs
+## Músicas em Destaque
 
 1. **World Is Mine** (ワールドイズマイン) - ryo (2008)
 2. **Rolling Girl** (ローリンガール) - wowaka (2010)
